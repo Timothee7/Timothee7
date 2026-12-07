@@ -5,7 +5,7 @@ Je travaille sur toute la chaîne de la donnée sportive : de la mesure
 (capture de mouvement, centrales inertielles, capteurs Arduino)
 jusqu'à l'analyse et la restitution des résultats.
 
-🎯 Je recherche un stage d'au moins 4 semaines à partir d'avril 2027.
+Je recherche un stage d'au moins 4 semaines à partir d'avril 2027.
 
 ## Projets
 - **Suivi de charge de cyclistes** : bilans de performance (RPE, FC, puissance, distance, vitesse)
