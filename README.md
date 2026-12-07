@@ -1,16 +1,21 @@
-## Hi there 👋
+# Timothée Jamin
 
-<!--
-**Timothee7/Timothee7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en Master Sciences du Numérique et Sport (EUR Digisport, Rennes).
+Je travaille sur toute la chaîne de la donnée sportive : de la mesure
+(capture de mouvement, centrales inertielles, capteurs Arduino)
+jusqu'à l'analyse et la restitution des résultats.
 
-Here are some ideas to get you started:
+🎯 Je recherche un stage d'au moins 4 semaines à partir d'avril 2027.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projets
+- **Stress mécanique en course** : taux de charge vertical et accélération tibiale (congrès SOFAMEA 2027) (EN COURS)
+- **Suivi de charge de cyclistes** : bilans de performance (RPE, FC, puissance, distance, vitesse)
+- **Biomécanique du lancer de fléchettes** : capture de mouvement Qualisys, laboratoire M2S
+- **Capteur de pompes sur Arduino** : répartition gauche-droite de la force et comptage des répétitions (EN COURS)
+- **API d'analyse de traces GPX** : recherche et comparaison de parcours de trail
+
+## Outils
+Python · R · SQL · Power BI · Qualisys · Arduino · QGIS
+
+## Contact
+· timothee.jamin@protonmail.com
